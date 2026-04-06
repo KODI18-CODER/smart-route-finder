@@ -1,0 +1,38 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #EDE0E4;
+}
+
+h1 {
+    color: #3A5A40;
+}
+
+h2 {
+    color: #344E41;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.login-btn {
+    background-color: #588157;
+}
+
+.signup-btn {
+    background-color: #A98467;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+}
+
+.container {
+    margin-top: 100px;
+}

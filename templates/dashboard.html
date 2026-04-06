@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h2>Find Your Route</h2>
+
+<form method="POST">
+    <input type="text" name="start" placeholder="Start Node"><br>
+    <input type="text" name="end" placeholder="End Node"><br>
+    <button type="submit">Find Path</button>
+</form>
+
+{% if error %}
+    <h3 style="color:red;">{{ error }}</h3>
+{% endif %}
+
+{% if path %}
+    <h3>Shortest Distance: {{ distance }}</h3>
+    <h3>Path: {{ path }}</h3>
+{% endif %}
+
+</body>
+</html>

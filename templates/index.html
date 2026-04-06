@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Route Finder</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body style="font-family: Arial; text-align: center; background-color: #EDE0E4;">
+
+    <!-- Logo -->
+    <h1 style="color:#3A5A40;">🚀 Smart Route Finder</h1>
+
+    <!-- Welcome Text -->
+    <h2 style="color:#344E41;">Welcome to Smart Route Finder</h2>
+
+    <!-- Tagline -->
+    <p style="color:#6D6875;">
+        #FindShortestPath #SmartNavigation #DSAProject
+    </p>
+
+    <!-- Login & Signup Buttons -->
+    <div style="margin:20px;">
+        <button style="padding:10px 20px; background:#588157; color:white; border:none;">
+            Login
+        </button>
+
+        <button style="padding:10px 20px; background:#A98467; color:white; border:none;">
+            Sign Up
+        </button>
+    </div>
+
+    <hr style="margin:30px;">
+
+    <!-- Route Finder Form -->
+    <h3 style="color:#344E41;">Find Your Route</h3>
+
+    <form method="POST">
+        <input type="text" name="start" placeholder="Start Node" 
+        style="padding:10px; margin:10px;"><br>
+
+        <input type="text" name="end" placeholder="End Node" 
+        style="padding:10px; margin:10px;"><br>
+
+        <button type="submit" 
+        style="padding:10px 20px; background:#3A5A40; color:white; border:none;">
+            Find Path
+        </button>
+    </form>
+
+    {% if path %}
+        <h3 style="color:#344E41;">Shortest Distance: {{ distance }}</h3>
+        <h3 style="color:#588157;">Path: {{ path }}</h3>
+    {% endif %}
+
+</body>
+</html>
